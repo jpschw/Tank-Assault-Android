@@ -1,0 +1,6 @@
+#intellij
+.idea/
+*.iws
+./out/*
+# Mac
+.DS_Store
